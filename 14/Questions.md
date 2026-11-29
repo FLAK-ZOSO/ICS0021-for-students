@@ -1,0 +1,22 @@
+# Linux Administration - Week 14 - Questions
+
+- What is the role of POST in the boot process?
+- What is the difference between MBR and GPT?
+- What is the ESP and what does it provide?
+- What is the role of GRUB2 in the boot process?
+- Describe what passes the control to the bootloader and to what the bootloader passes the control.
+- What is the role of the initramfs and why is it needed?
+- What is the role of `/sbin/init` in the boot process?
+- What is the process number 1 in any running Linux instance and what relationship does it have with other processes?
+- How can you edit the boot entries in GRUB?
+- Describe what Secure Boot is and what guarantee it provides.
+- How is `default.target` a special target in systemd?
+- What is the difference between a boot ISO, a minimal ISO, and a DVD ISO for installing RHEL?
+- Make three examples of arguments that can be specified in a kickstart file in Anaconda.
+- What is the difference between `initramfs`/`initrd` and `vmlinuz`?
+- What does `shim` do in a Secure Boot chain, and what does it load next?
+- What happens between the kernel loading the initramfs and systemd starting on the installed root filesystem?
+- What is the `/sysroot` path used for during early boot?
+- When might you need to rebuild an initramfs?
+- Is the system aware of whether it booted in EFI mode or legacy BIOS mode?
+- What do the kernel arguments `root=` and `console=` respectively control?
