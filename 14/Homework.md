@@ -1,5 +1,11 @@
 # Week 14 homework
 
+> [!WARNING]
+> This homework has to be finished by the evening of Sunday, December 13, because I need to delete your VMs to give you a fresh start at the exam.
+
+> [!NOTE]
+> It probably goes without saying but I am writing it here for simplicity just in case: bring your ID at the exam, be punctual or even early if you can, switch off and put away any personal devices upon entering.
+
 ## Disabling IPv6 at boot
 
 > [!TIP]
